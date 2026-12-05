@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akash &amp; Dhriti – Venues</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender, festive, formal – a wedding card
+   IDEA: the venue card tucked inside the invitation
+   PICTURE: a gold-framed card with two choices, one per day
+   COLOUR and TYPE: deep mauve ground, dusty pink, gold; Great Vibes + Cormorant Garamond, as on the invitation
+   LAYOUT: one centred card on one screen, two large tappable choices */
+:root{color-scheme:dark;--bg:#3b2440;--bg2:#5a3a5c;--card:#4a2d4e;--ink:#f6e6d8;--soft:#d9bfc9;--gold:#d8b26a;--gold2:#f1d79c}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color:var(--ink);font:17px/1.5 "Cormorant Garamond",Georgia,serif;overflow-x:clip;
+ background:radial-gradient(120% 80% at 50% 0%,#7a4f73 0%,var(--bg2) 35%,var(--bg) 100%) fixed;
+ display:grid;place-items:center;padding:28px 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.card{width:min(440px,100%);position:relative;padding:44px 28px 34px;text-align:center;
+ background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(0,0,0,.08)),var(--card);
+ border:1px solid rgba(216,178,106,.65);border-radius:200px 200px 18px 18px;
+ box-shadow:0 0 0 7px var(--card),0 0 0 8px rgba(216,178,106,.45),0 30px 60px rgba(0,0,0,.35);
+ animation:rise .9s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.feather{width:46px;height:46px;margin:6px auto 4px;display:block}
+.om{font-size:14px;letter-spacing:.04em;color:var(--soft);margin:0}
+h1{font:400 clamp(40px,11vw,52px)/1.05 "Great Vibes",cursive;margin:12px 0 4px;color:var(--gold2);text-wrap:balance}
+.amp{font-size:.6em}
+.lead{margin:0 auto 6px;color:var(--soft);font-style:italic;max-width:30ch}
+.rule{display:flex;align-items:center;gap:10px;justify-content:center;margin:18px 0 22px;color:var(--gold)}
+.rule::before,.rule::after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+.rule::after{transform:scaleX(-1)}
+.opts{display:grid;gap:14px}
+.opt{display:block;text-decoration:none;color:var(--ink);padding:18px 18px 16px;border-radius:14px;
+ border:1px solid rgba(216,178,106,.55);background:rgba(255,255,255,.05);
+ transition:background .2s,transform .2s,border-color .2s;min-height:44px}
+.opt:hover,.opt:focus-visible{background:rgba(216,178,106,.14);border-color:var(--gold2);transform:translateY(-1px);outline:none}
+.opt:focus-visible{box-shadow:0 0 0 3px rgba(241,215,156,.5)}
+.date{font:600 22px/1.1 "Cormorant Garamond",serif;color:var(--gold2)}
+.date sup{font-size:.55em}
+.what{font:400 26px/1.15 "Great Vibes",cursive;color:var(--ink);margin:6px 0 2px}
+.where{font-size:15px;color:var(--soft)}
+.go{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:14px;font-weight:600;color:var(--gold2);white-space:nowrap}
+.go svg{width:16px;height:16px}
+.foot{margin:22px 0 0;font-size:14px;color:var(--soft);font-style:italic}
+</style>
+<main class="card">
+ <svg class="feather" viewBox="0 0 48 48" aria-hidden="true">
+  <defs><radialGradient id="eye" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#1b3f8a"/><stop offset=".45" stop-color="#1f7a7a"/><stop offset=".75" stop-color="#c9a24a"/><stop offset="1" stop-color="#3f6b3a"/></radialGradient></defs>
+  <path d="M24 46 C23 34 22 22 24 6" stroke="#d8b26a" stroke-width="1.2" fill="none"/>
+  <ellipse cx="24" cy="15" rx="10" ry="12" fill="#3f6b3a" opacity=".85"/>
+  <ellipse cx="24" cy="15" rx="7" ry="8.5" fill="url(#eye)"/>
+  <ellipse cx="24" cy="14.5" rx="2.6" ry="3.2" fill="#0d1f4a"/>
+ </svg>
+ <p class="om">|| Radhe Krishnaaya Namah ||</p>
+ <h1>Akash <span class="amp">weds</span> Dhriti</h1>
+ <p class="lead">Which day's venue would you like directions to?</p>
+ <div class="rule" aria-hidden="true">✿</div>
+
+ <nav class="opts" aria-label="Choose a venue">
+  <a class="opt" href="https://maps.app.goo.gl/y6pKFWxD8Bxcnedp6">
+   <div class="date">2<sup>nd</sup> February 2027</div>
+   <div class="what">Haldi &amp; Sangeet</div>
+   <div class="where">Haldi 3:30 PM · Sangeet 7:00 PM</div>
+   <span class="go">Open in Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+  </a>
+  <a class="opt" href="https://maps.app.goo.gl/GZDyu5w7Af5BsL5k7">
+   <div class="date">3<sup>rd</sup> February 2027</div>
+   <div class="what">Mandwa Muhrat &amp; Wedding</div>
+   <div class="where">Marshall Lawns, Bombay · 9:00 AM &amp; 3:00 PM</div>
+   <span class="go">Open in Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+  </a>
+ </nav>
+
+ <p class="foot">We look forward to celebrating with you!</p>
+</main>
+</body>
+</html>
